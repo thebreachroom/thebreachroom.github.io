@@ -5,11 +5,6 @@
     "video_id": "ZRErL_YarUo"
   },
   {
-    "numero": "001",
-    "titre": "Binance Lost $6.3 Billion in One Night. Here's How.",
-    "video_id": "Ufi1cs1ClRo"
-  },
-  {
     "numero": "002",
     "titre": "How Hackers Heated France's Supermarket Fridges to 50°C",
     "video_id": "nT-h7blo3Mo"
@@ -28,5 +23,10 @@
     "numero": "006",
     "titre": "1Password Breached Through One Employee's GitHub Account | This Week in Breaches",
     "video_id": "xtG24Hwp3DQ"
+  },
+  {
+    "numero": "001",
+    "titre": "Binance Lost $6.3 Billion in One Night. Here's How.",
+    "video_id": "Ufi1cs1ClRo"
   }
 ]
